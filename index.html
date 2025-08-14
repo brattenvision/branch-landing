@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Este archivo define la landing page de BRANCH.
+      Para editar contenido, busca los comentarios a continuación y modifica el texto entre comillas.
+      La estructura combina HTML, CSS y JavaScript en un solo archivo para facilitar la edición sin depender de compiladores.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BRANCH | Disciplina y Estilo</title>
+    <!-- Google Fonts: tipografía moderna y minimalista -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome: iconos minimalistas -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-p38n6jqPj9z5Q23P7kjJ6Qdb8lLYS5ce5Z1t0Osa6JvG6t7qv0WiCjpj3lvsVH3E7AvE+Gh23eCpFqN+21y5OQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      /*
+        Variables CSS para colores principales.
+        Puedes cambiar estos valores para ajustar la paleta del sitio.
+      */
+      :root {
+        --primary-color: #e50914; /* rojo corporativo */
+        --dark-color: #000000;   /* negro de fondo */
+        --gray-color: #aaaaaa;   /* gris neutro para texto secundario */
+        --light-color: #ffffff;  /* blanco para contrastes */
+        --max-width: 1200px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--dark-color);
+        color: var(--light-color);
+        overflow-x: hidden;
+      }
+
+      /* Secciones generales */
+      section {
+        padding: 80px 20px;
+      }
+
+      h1,
+      h2 {
+        margin: 0 0 20px;
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0 0 20px;
+        color: var(--gray-color);
+        font-size: 1rem;
+      }
+
+      /* Hero quote */
+      .hero {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 2.6rem;
+        max-width: 900px;
+      }
+
+      /* Sección de presentación con imagen de fondo */
+      .presentation {
+        position: relative;
+        background-image: url('images/hero.jpg');
+        background-size: cover;
+        background-position: center;
+        color: var(--light-color);
+        text-align: center;
+      }
+      .presentation::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+      }
+      .presentation .content {
+        position: relative;
+        z-index: 1;
+        max-width: var(--max-width);
+        margin: auto;
+      }
+      .presentation h2 {
+        font-size: 2.4rem;
+        color: var(--primary-color);
+      }
+      .presentation p {
+        font-size: 1.2rem;
+        color: var(--light-color);
+      }
+
+      /* Lista de recursos */
+      .resources ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 auto;
+        max-width: 600px;
+      }
+      .resources li {
+        display: flex;
+        align-items: center;
+        padding: 8px 0;
+        font-size: 1rem;
+      }
+      .resources li i {
+        color: var(--primary-color);
+        margin-right: 10px;
+        min-width: 20px;
+        text-align: center;
+      }
+      .resources li a {
+        text-decoration: none;
+        color: var(--primary-color);
+      }
+      .resources li span {
+        color: var(--gray-color);
+      }
+
+      /* Botón generico */
+      .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        margin-top: 10px;
+        border: 2px solid var(--primary-color);
+        color: var(--primary-color);
+        text-transform: uppercase;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: background 0.3s ease, color 0.3s ease;
+      }
+      .btn:hover {
+        background-color: var(--primary-color);
+        color: var(--dark-color);
+      }
+
+      /* Animaciones de aparición */
+      .hidden {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      }
+      .show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsivo */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 1.8rem;
+          padding: 0 10px;
+        }
+        .presentation h2 {
+          font-size: 1.8rem;
+        }
+        .presentation p {
+          font-size: 1rem;
+        }
+        .btn {
+          padding: 10px 20px;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Hero Quote: modifica la frase de apertura aquí -->
+    <section class="hero">
+      <h1 class="hidden">
+        "No es que nos falte tiempo, es que lo desperdiciamos." — Séneca
+      </h1>
+    </section>
+
+    <!-- Sección 1: Presentación de BRANCH -->
+    <section class="presentation">
+      <div class="content hidden">
+        <h2>BRANCH</h2>
+        <p>
+          <!-- Puedes modificar este texto de presentación aquí -->
+          BRANCH no es solo una marca, es un estándar. Aquí no buscamos motivación
+          barata: buscamos resultados reales. Disciplina, estética y mentalidad
+          ganadora, desde México para los que se exigen más.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección 2: Recursos -->
+    <section class="resources">
+      <div class="hidden">
+        <h2>Recursos</h2>
+        <p>
+          Hazte más fuerte en todos los sentidos. Aquí tienes herramientas
+          gratuitas que uso y recomiendo para entrenar, leer, aprender y
+          enfocarte.
+        </p>
+        <ul>
+          <!-- Enlaces de recursos: reemplaza los # con tus enlaces reales o deja "Próximamente" con ícono de candado -->
+          <li>
+            <i class="fa-solid fa-dumbbell"></i>
+            <a href="#" target="_blank">Rutinas</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-book"></i>
+            <span>Próximamente <i class="fa-solid fa-lock"></i></span>
+          </li>
+          <li>
+            <i class="fa-solid fa-video"></i>
+            <span>Próximamente <i class="fa-solid fa-lock"></i></span>
+          </li>
+          <li>
+            <i class="fa-solid fa-scroll"></i>
+            <span>Próximamente <i class="fa-solid fa-lock"></i></span>
+          </li>
+          <li>
+            <i class="fa-solid fa-music"></i>
+            <span>Próximamente <i class="fa-solid fa-lock"></i></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sección 3: Comunidad -->
+    <section class="comunidad">
+      <div class="hidden">
+        <h2>Comunidad</h2>
+        <p>
+          No entres si buscas excusas. La comunidad BRANCH es un espacio
+          privado para quienes están dispuestos a entrenar, aprender y dejar la
+          mediocridad atrás.
+        </p>
+        <a href="#" class="btn"
+          >Únete al Discord / WhatsApp – Tu acceso directo a entrenamientos,
+          retos y conversaciones sin filtro.</a
+        >
+      </div>
+    </section>
+
+    <!-- Sección 4: Productos destacados -->
+    <section class="productos">
+      <div class="hidden">
+        <h2>Productos Destacados</h2>
+        <p>
+          Viste tu progreso. Ediciones limitadas de ropa y accesorios para
+          entrenamiento diseñados para rendir y destacar.
+        </p>
+        <a href="#" class="btn"
+          >Ver tienda – Stock limitado, no hay segundas oportunidades.</a
+        >
+      </div>
+    </section>
+
+    <!-- Sección 5: Frase final y llamada a la acción -->
+    <section class="final">
+      <div class="hidden">
+        <p>
+          Lo que no empieces hoy, lo lamentarás mañana. Actúa ahora. Cambia tu
+          cuerpo, tu mentalidad y tu entorno.
+        </p>
+        <a href="#" class="btn">Empieza ahora – Únete a BRANCH.</a>
+      </div>
+    </section>
+
+    <!-- Script para revelar los elementos al hacer scroll -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.2,
+          }
+        );
+        document.querySelectorAll('.hidden').forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>
